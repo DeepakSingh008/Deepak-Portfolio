@@ -77,14 +77,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "Deepak Singh — Software Engineer & CS Student" },
+      { name: "description", content: "Portfolio of Deepak Singh, B.Tech CSE student at Graphic Era Hill University. Projects in Flask, React, machine learning and AWS." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "Deepak Singh — Software Engineer & CS Student" },
+      { property: "og:description", content: "Portfolio of Deepak Singh, B.Tech CSE student at Graphic Era Hill University. Projects in Flask, React, machine learning and AWS." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "Deepak Singh — Software Engineer & CS Student" },
+      { name: "twitter:description", content: "Portfolio of Deepak Singh, B.Tech CSE student at Graphic Era Hill University. Projects in Flask, React, machine learning and AWS." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/4607bb4c-2d41-4b07-bc15-ca7cd6c56d8a/id-preview-010300f9--5cebdc51-a298-45d5-9409-13ebafe3e3f5.lovable.app-1785614544375.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/4607bb4c-2d41-4b07-bc15-ca7cd6c56d8a/id-preview-010300f9--5cebdc51-a298-45d5-9409-13ebafe3e3f5.lovable.app-1785614544375.png" },
     ],
     links: [
       {

@@ -25,7 +25,7 @@ export const Route = createFileRoute("/")({
       {
         property: "og:description",
         content:
-          "Projects in Flask, React, machine learning and AWS. 150+ LeetCode problems solved, AWS certified training, hackathon finalist.",
+          "Portfolio of Deepak Singh, B.Tech CSE student at Graphic Era Hill University. Projects in Flask, React, machine learning and AWS.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
